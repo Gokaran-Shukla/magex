@@ -4,7 +4,7 @@ title: "magex: from Wannier Hamiltonians to magnetic textures, ordering temperat
 authors:
   - family-names: Shukla
     given-names: Gokaran
-version: 0.2.0
+version: 0.3.0
 date-released: 2026-11-12
 license: MIT
 repository-code: "https://github.com/Gokaran-Shukla/magex"
