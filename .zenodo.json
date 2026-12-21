@@ -1,0 +1,19 @@
+{
+  "title": "magex: from Wannier Hamiltonians to magnetic textures, ordering temperatures and micromagnetics",
+  "upload_type": "software",
+  "description": "From first principles to devices: magnetic exchange tensors from Wannier90 Hamiltonians, atomistic spin dynamics (LLG), Monte Carlo ordering temperatures and finite-difference micromagnetics, in one Python package. MPI/multithreaded on CPUs.",
+  "creators": [
+    {
+      "name": "Shukla, Gokaran",
+      "orcid": "0000-0001-9332-3332",
+    }
+  ],
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Gokaran-Shukla/magex",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
