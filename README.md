@@ -1,7 +1,5 @@
 # magex
 
-📘 **Complete manual (PDF):** [docs/magex_manual.pdf](docs/magex_manual.pdf) — documentation, tutorials and quizzes in one file.
-
 **From first principles to devices: magnetic exchange tensors from Wannier90 Hamiltonians, atomistic
 spin dynamics (LLG), Monte Carlo ordering temperatures and finite-difference micromagnetics, in one
 Python package. MPI/multithreaded on CPUs.**
@@ -50,8 +48,6 @@ T_C/T_N, micromagnetics (μMAG SP4), thin-film recipes (skyrmions, hysteresis, v
 multilayers), DFT → micromagnetics, Python API.
 
 ---
-
-**Presentation:** [`docs/magex_complete_formalism.pdf`](docs/magex_complete_formalism.pdf) — 100-slide Beamer deck with the complete mathematical formalism (exchange from Wannier Hamiltonians, atomistic spin model, spin dynamics, statistical mechanics, energy landscapes, micromagnetics, implementation and benchmarks). Source: `docs/slides_src/magex_complete.tex` (+ `engine_parts.tex`, figures from `make_figs.py` and `make_figs_engine.py`).
 
 ## Part I — exchange parameters from Wannier Hamiltonians
 
@@ -280,8 +276,6 @@ A SLURM template for a 40-core node is in [`examples/slurm_40cores.sh`](examples
 
 ## Theory in brief
 
-A full derivation of every formula, with proofs, is in the slide deck [`docs/magex_theory_slides.pdf`](docs/magex_theory_slides.pdf) (LaTeX source in `docs/slides_src/`).
-
 **Model.** Every Hamiltonian is stored as $H(\mathbf R) = H_0(\mathbf R)\otimes 1 + \sum_c [X_c(\mathbf R) + S_c(\mathbf R)]\otimes\sigma_c$, with $X$ the time-odd exchange field and $S$ the time-even SOC.
 
 **Perturbation.** Rotating site $i$'s exchange field about axis $\mathbf e_a$ gives $W_{ia} = \Pi_i Y_a + Y_a^\dagger\Pi_i$ with $Y_a = (\mathbf e_a\times X_L)\cdot\boldsymbol\sigma$. Here $X_L$ assigns each inter-atomic exchange element to the two atoms with weights $w_a/(w_a+w_b)$, where $w$ is the on-site field strength. The pieces add up to the full $X$, so a uniform rotation is a true global rotation.
@@ -462,7 +456,7 @@ magex/
 tests/                exactness tests (exchange engines, LLG, MC, micromagnetics)
 examples/             exchange inputs, spindyn/ (LLG, MC), micromag/ (thin films, devices)
 validation_runs/      outputs for SrMnO3, bcc Fe, CrI3 (results.json.gz used by the examples)
-docs/                 theory slides, tutorials/
+docs/                 tutorials/, benchmarks
 ```
 
 ## Citing

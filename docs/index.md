@@ -275,8 +275,6 @@ A SLURM template for a 40-core node is in [`examples/slurm_40cores.sh`](examples
 
 ## Theory in brief
 
-A full derivation of every formula, with proofs, is in the slide deck [`docs/magex_theory_slides.pdf`](docs/magex_theory_slides.pdf) (LaTeX source in `docs/slides_src/`).
-
 **Model.** Every Hamiltonian is stored as $H(\mathbf R) = H_0(\mathbf R)\otimes 1 + \sum_c [X_c(\mathbf R) + S_c(\mathbf R)]\otimes\sigma_c$, with $X$ the time-odd exchange field and $S$ the time-even SOC.
 
 **Perturbation.** Rotating site $i$'s exchange field about axis $\mathbf e_a$ gives $W_{ia} = \Pi_i Y_a + Y_a^\dagger\Pi_i$ with $Y_a = (\mathbf e_a\times X_L)\cdot\boldsymbol\sigma$. Here $X_L$ assigns each inter-atomic exchange element to the two atoms with weights $w_a/(w_a+w_b)$, where $w$ is the on-site field strength. The pieces add up to the full $X$, so a uniform rotation is a true global rotation.
@@ -429,7 +427,7 @@ magex/
 tests/                exactness tests (exchange engines, LLG, MC, micromagnetics)
 examples/             exchange inputs, spindyn/ (LLG, MC), micromag/ (thin films, devices)
 validation_runs/      outputs for SrMnO3, bcc Fe, CrI3 (results.json.gz used by the examples)
-docs/                 theory slides, tutorials/
+docs/                 tutorials/, benchmarks
 ```
 
 ## Citing
@@ -452,8 +450,3 @@ and, for the dynamics engines,
 ## Licence
 
 MIT, see [`LICENSE`](LICENSE). The validation runs use the public [TB2J example data](https://github.com/mailhexu/TB2J_examples); that data is not redistributed here.
-
-
-## Presentation
-
-The complete mathematical formalism of magex as a Beamer deck: [magex_complete_formalism.pdf](magex_complete_formalism.pdf).

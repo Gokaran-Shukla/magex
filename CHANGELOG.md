@@ -36,7 +36,7 @@
   RK4 / RK2 / Euler / Heun solvers, moving frame, OVF autosave and field maps
 - exporters translate `[structure]`, `[program]` and `[llg]` to VAMPIRE, UppASD and Spirit input; the mumax3
   exporter handles several regions, CSG shapes and the new terms
-- docs: complete 100-slide Beamer deck of the formalism (docs/magex_complete_formalism.pdf); tutorials 18–20, feature matrix against VAMPIRE, UppASD, Spirit and mumax3
+- docs: tutorials 18–20, feature matrix against VAMPIRE, UppASD, Spirit and mumax3
 - speed: multithreaded numba kernels (fused Heun/Depondt steps, ziggurat RNG on chunked xorshift streams,
   compact symmetry-reduced coupling storage, parallel Monte Carlo colour sweeps, fused micromagnetic local
   fields, optional single-precision demag); faster per core than VAMPIRE, UppASD and Spirit on the same CPU
